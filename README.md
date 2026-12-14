@@ -1,8 +1,12 @@
 <div align="center">
 
+<img src="assets/fon.gif" width="100%">
+
 ## About Me
 
-Hi! I'm an aspiring backend developer focused on the Rust ecosystem. I enjoy building fast asynchronous APIs, working with databases, and packaging services with Docker.
+Hi! I'm an aspiring backend developer focused on the Rust ecosystem.
+
+Proud pug lover.
 
 ## Skills & Tools
 
